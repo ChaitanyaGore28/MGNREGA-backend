@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: mgnrega-backend
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/mgnrega}
+  redis:
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
+
+app:
+  state: ${APP_STATE:Maharashtra}
+  api:
+    key: ${DATAGOV_API_KEY:579b464db66ec23bdd000001db80f2c1ce1a46e56aa6db5ecbc986d5}
+    resource-id: ee03643a-ee4c-48c2-ac30-9f2ff26ab722
+
+logging:
+  level:
+    root: INFO
+    org.example.mgnrega: DEBUG
